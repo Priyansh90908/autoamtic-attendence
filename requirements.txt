@@ -1,0 +1,8 @@
+face_recognition
+dlib
+opencv-python
+numpy
+Pillow
+SQLAlchemy
+mysql-connector-python
+python-dotenv
